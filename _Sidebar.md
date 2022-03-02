@@ -1,3 +1,3 @@
 **A&SClean**
 
-* [Home] (https://github.com/MuriloGomesMunhoz/A-SClean/wiki)
+* [Home](https://github.com/MuriloGomesMunhoz/A-SClean/wiki)
