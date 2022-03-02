@@ -1,4 +1,4 @@
-### Cliente
+# Cliente
 
 * Faz o cadastro na plataforma, informando dados pessoais, financeiros e de residência;
 * Busca por lavanderias especializadas próximas a área de residência;
@@ -12,7 +12,7 @@
 * Modifica informações de perfil.
 * Avalia o serviço.
 
-### Lavanderia
+# Lavanderia
 
 * Faz o cadastro na plataforma, informando dados, financeiros e de localidade;
 * Informa suas especialidades;
@@ -26,7 +26,7 @@
 * Modifica informações de perfil;
 
 
-### A&S Clean
+# A&S Clean
 
 * Notifica ambas as partes durante o processo;
 * Avalia cadastro das lavanderias;
