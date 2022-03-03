@@ -6,4 +6,4 @@ Aluno de Ciências da Computação no Centro Universitário FEI, atualmente trab
 
 
 ## Vítor Martins Oliveira
-(TEXTINHO)
+Estudando no momento Ciências da Computação no Centro Universitário FEI, atuando como Analista pela Tecncomp, sempre tive uma grande intimidade e curiosidade em questão de novas tecnologias, motivo esse que me faz buscar e complementar meu conhecimento sobre a área. Tendo como favoritismo a área de programação back-end.
