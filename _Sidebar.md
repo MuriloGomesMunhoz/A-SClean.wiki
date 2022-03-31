@@ -5,4 +5,4 @@
 * 💪 [Team](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Team)
 * 📖 [Lista de Atividades de Negócio](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
 * ⚙️ [Processos Envolvidos](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Processos-Envolvidos)
-* 🤖 [Protótipos] (https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Prototipos)
+* 🤖 [Protótipos](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Prototipos)
