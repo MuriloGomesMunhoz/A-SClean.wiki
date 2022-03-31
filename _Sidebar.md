@@ -6,4 +6,4 @@
 * 📖 [Lista de Atividades de Negócio](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
 * ⚙️ [Processos Envolvidos](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Processos-Envolvidos)
 * 🤖 [Protótipos](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Protótipos)
-* 📝 [Casos de Uso]()
+* 📝 [Casos de Uso](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Casos-de-Uso)
