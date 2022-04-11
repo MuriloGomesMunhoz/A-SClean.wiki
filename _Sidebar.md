@@ -1,13 +1,13 @@
 👟 **A&SClean** 👟
 
-* 🏠 [Home](https://github.com/MuriloGomesMunhoz/A-SClean/wiki)
-* 📘 [Descrição](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Descri%C3%A7%C3%A3o)
-* 💪 [Team](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Team)
+* 🏠 [**Home**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki)
+* 📘 [**Descrição**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Descri%C3%A7%C3%A3o)
+* 💪 [**Team**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Team)
 ***
-* 📖 [Lista de Atividades de Negócio](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
-* ⚙️ [Processos Envolvidos](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Processos-Envolvidos)
+* 📖 [**Lista de Atividades de Negóci**o](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
+* ⚙️ [**Processos Envolvidos**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Processos-Envolvidos)
 ***
-* 🤖 [Protótipos](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Protótipos)
+* 🤖 [**Protótipos**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Protótipos)
 ***
-* 📚 [Dicionário de Dados](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Dicion%C3%A1rio-de-Dados)
-* 📝 [Casos de Uso](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Casos-de-Uso)
+* 📚 [**Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Dicion%C3%A1rio-de-Dados)
+* 📝 [**Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Casos-de-Uso)
