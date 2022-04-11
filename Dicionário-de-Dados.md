@@ -15,8 +15,8 @@
     4. UC03 - Solicita Agendamento: Funcionalidade em que o cliente irá agendar o serviço desejado de acordo com as datas disponíveis informadas pela lavanderia escolhida.
 	3. UC04 - Realiza Serviço: Funcionalidade em que a lavanderia executará o serviço escolhido pelo cliente.
 	4. UC05 - Realiza Pagamento: Funcionalidade na qual o cliente irá fazer o pagamento do serviço escolhido.
-	5. UC06 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
-	6. UC07- Gerencia o Pagamento: Funcionalidade que faz com que o meio de pagamento seja responsabilidade da A&SClean.
+	5. UC06 - Gerencia o Pagamento: Funcionalidade que faz com que o meio de pagamento seja responsabilidade da A&SClean.
+	6. UC07 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
 
 ***
 ## Lista de Processos que cada ator participa:
