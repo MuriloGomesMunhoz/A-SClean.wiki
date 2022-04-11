@@ -10,4 +10,4 @@
 * 🤖 [**Protótipos**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Protótipos)
 ***
 * 📚 [**Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Dicion%C3%A1rio-de-Dados)
-* 📝 [**Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Casos-de-Uso)
+* 📝 [**Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Casos-de-Uso)
