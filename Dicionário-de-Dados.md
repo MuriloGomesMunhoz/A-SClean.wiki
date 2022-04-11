@@ -12,10 +12,11 @@
 ### Casos de uso:
 	1. UC01 - Realiza cadastro: Funcionalidade em que o cliente e a lavanderia irão solicitar a adesão à plataforma.
 	2. UC02 - Autentica o Usuário: Funcionalidade que terá a função de autenticar o usuário à plataforma utilizando as credencias previamente cadastradas.
-	3. UC03 - Realiza Serviço: Funcionalidade em que a lavanderia executará o serviço escolhido pelo cliente.
-	4. UC04 - Realiza Pagamento: Funcionalidade na qual o cliente irá fazer o pagamento do serviço escolhido.
-	5. UC05 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
-	6. UC06 - Gerencia o Pagamento: Funcionalidade que faz com que o meio de pagamento seja responsabilidade da A&SClean.
+    4. UC03 - Solicita Agendamento: Funcionalidade em que o cliente irá agendar o serviço desejado de acordo com as datas disponíveis informadas pela lavanderia escolhida.
+	3. UC04 - Realiza Serviço: Funcionalidade em que a lavanderia executará o serviço escolhido pelo cliente.
+	4. UC05 - Realiza Pagamento: Funcionalidade na qual o cliente irá fazer o pagamento do serviço escolhido.
+	5. UC06 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
+	6. UC07- Gerencia o Pagamento: Funcionalidade que faz com que o meio de pagamento seja responsabilidade da A&SClean.
 
 ***
 ## Lista de Processos que cada ator participa:
