@@ -10,19 +10,19 @@
 ***
 
 ### Casos de uso:
-	1. UC01 - Realiza cadastro: Funcionalidade em que o cliente e a lavanderia irão solicitar a adesão à plataforma.
-	2. UC02 - Autentica o Usuário: Funcionalidade que terá a função de autenticar o usuário à plataforma utilizando as credencias previamente cadastradas.
-    4. UC03 - Solicita Agendamento: Funcionalidade em que o cliente irá agendar o serviço desejado de acordo com as datas disponíveis informadas pela lavanderia escolhida.
-	3. UC04 - Realiza Serviço: Funcionalidade em que a lavanderia executará o serviço escolhido pelo cliente.
-	4. UC05 - Realiza Pagamento: Funcionalidade na qual o cliente irá fazer o pagamento do serviço escolhido.
-	5. UC06 - Gerencia o Pagamento: Funcionalidade que faz com que o meio de pagamento seja responsabilidade da A&SClean.
-	6. UC07 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
+	1. CSU001 - Realiza cadastro: Funcionalidade em que o cliente e a lavanderia irão solicitar a adesão à plataforma.
+	2. CSU002 - Autentica o Usuário: Funcionalidade que terá a função de autenticar o usuário à plataforma utilizando as credencias previamente cadastradas.
+    4. CSU003 - Solicita Agendamento: Funcionalidade em que o cliente irá agendar o serviço desejado de acordo com as datas disponíveis informadas pela lavanderia escolhida.
+	3. CSU004 - Realiza Serviço: Funcionalidade em que a lavanderia executará o serviço escolhido pelo cliente.
+	4. CSU005 - Realiza Pagamento: Funcionalidade na qual o cliente irá fazer o pagamento do serviço escolhido.
+	5. CSU006 - Gerencia o Pagamento: Funcionalidade que faz com que o meio de pagamento seja responsabilidade da A&SClean.
+	6. CSU007 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
 
 ***
 ## Lista de Processos que cada ator participa:
 
 
-|               |                                                           Processo 01                                                          |
+|               |                                                           Processo 001                                                          |
 |---------------|:------------------------------------------------------------------------------------------------------------------------------:|
 | Ator:         | Cliente/Prestador de Serviço                                                                                                   |
 | Casos de Uso: | Cadastro                                                                                                                       |
@@ -30,7 +30,7 @@
 
 ***
 
-|               |                                                                                                                        Processo 02                                                                                                                       |
+|               |                                                                                                                        Processo 002                                                                                                                       |
 |---------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Ator:         | Cliente                                                                                                                                                                                                                                                  |
 | Casos de Uso: | Agendamento                                                                                                                                                                                                                                              |
@@ -38,7 +38,7 @@
 
 ***
 
-|               |                                                                               Processo 03                                                                               |
+|               |                                                                               Processo 003                                                                               |
 |---------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Ator:         | Cliente                                                                                                                                                                 |
 | Casos de Uso: | Pagamento                                                                                                                                                               |
@@ -46,7 +46,7 @@
 
 ***
 
-|               |                                       Processo 04                                      |
+|               |                                       Processo 004                                      |
 |---------------|:--------------------------------------------------------------------------------------:|
 | Ator:         | Cliente                                                                                |
 | Casos de Uso: | Avaliação                                                                              |
@@ -54,7 +54,7 @@
 
 ***
 
-|               |                                  Processo 05                                  |
+|               |                                  Processo 005                                  |
 |---------------|:-----------------------------------------------------------------------------:|
 | Ator:         | Prestador de Serviço                                                          |
 | Casos de Uso: | Serviço/Lavagem                                                               |
