@@ -11,3 +11,12 @@
 ***
 * 📚 [**Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Dicion%C3%A1rio-de-Dados)
 * 📝 [**Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Casos-de-Uso)
+***
+* [**Especificação | CSU001**]
+* [**Especificação | CSU002**]
+* [**Especificação | CSU003**]
+* [**Especificação | CSU004**]
+* [**Especificação | CSU005**]
+* [**Especificação | CSU006**]
+* [**Especificação | CSU007**]
+* [**Especificação | CSU008**]
