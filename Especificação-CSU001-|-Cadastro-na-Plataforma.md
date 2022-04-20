@@ -5,7 +5,7 @@
 | Sumário           | Realizar o cadastro na plataforma A                                                                                     |
 | Pré-Condições     | A plataforma exibe a página de cadastro requisitando os dados pessoais através das caixas de entrada de texto.          |
 | Pós-Condições     | O sistema deve armazenar as informações pessoais dos usuários e autenticar o usuário na plataforma, liberando o acesso. |
-| Ponto de Inclusão | CSU002 - Autentica o Usuário; CSU003 - Solicita o Agendamento                                                           |
+| Ponto de Inclusão | CSU004 - Realiza Serviço                                                           |
 | Ponto de Extensão | Não há                                                                                                                  |
 
 ***
