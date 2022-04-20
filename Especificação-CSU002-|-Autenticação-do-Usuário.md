@@ -5,7 +5,7 @@
 | Pré-Condições     | O cliente deve estar realizado o cadastro ou estar realizando um login.              |
 | Pós-Condições     | O sistema valida as credenciais do usuário para que ele possa utilizar a plataforma. |
 | Ponto de Inclusão |             CSU001 - Realiza Cadastro            |
-| Ponto de Extensão | Não há                                                                               |
+| Ponto de Extensão | Não há nenhum ponto de Extensão                                                                               |
 
 ***
 
