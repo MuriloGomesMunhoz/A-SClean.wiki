@@ -12,7 +12,7 @@
 * 📚 [**Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Dicion%C3%A1rio-de-Dados)
 * 📝 [**Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Casos-de-Uso)
 ***
-* [**Especificação | CSU001**](hhttps://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Cadastro-na-Plataforma)
+* [**Especificação | CSU001**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Cadastro-na-Plataforma)
 * [**Especificação | CSU002**]
 * [**Especificação | CSU003**]
 * [**Especificação | CSU004**]
