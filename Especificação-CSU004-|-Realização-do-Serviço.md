@@ -29,7 +29,8 @@
 ### Fluxo de Exceção:
     2.1 - A Lavanderia verifica que os itens não condizem com os selecionados pelo cliente.
     2.1.1 - Cliente é notificado do erro.
-    2.1.2 - Pula para o passo 6 do Fluxo Principal.
+    2.1.2 - Cliente recebe o reembolso com uma leve taxa de multa.
+    2.1.3 - Pula para o passo 6 do Fluxo Principal.
 
 
 
