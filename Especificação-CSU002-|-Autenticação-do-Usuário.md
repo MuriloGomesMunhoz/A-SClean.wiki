@@ -1,6 +1,6 @@
 |                   |                             CSU002 - Autentica o Usuário                             |
 |-------------------|:------------------------------------------------------------------------------------:|
-| Atores            | Principal: Cliente                                                                   |
+| Atores            | Principal: A&S Clean                                                                 |
 | Sumário           | Autentica o usuário dentro da plataforma.                                            |
 | Pré-Condições     | O cliente deve estar realizado o cadastro ou estar realizando um login.              |
 | Pós-Condições     | O sistema valida as credenciais do usuário para que ele possa utilizar a plataforma. |
