@@ -19,4 +19,3 @@
 * [**Especificação | CSU005**]
 * [**Especificação | CSU006**]
 * [**Especificação | CSU007**]
-* [**Especificação | CSU008**]
