@@ -1,6 +1,3 @@
-### _Feito por: [João Pedro Rosa Cezarino](https://github.com/akajhon)_
-
-***
 
 |                   |                                                CSU001 - Realiza Cadastro                                                |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
@@ -34,3 +31,7 @@
     3.1 - O Cliente não finaliza o preenchimento das caixas de texto de acordo com o requisitado.
     3.1.2 - O Sistema informa ao Cliente que os dados não foram completamente preenchidos.
     3.1.3 - Retorna ao passo 2 do Fluxo Principal.
+
+
+### _Feito por: [João Pedro Rosa Cezarino](https://github.com/akajhon)_
+
