@@ -23,11 +23,12 @@
 
 ***
 
-### Fluxo Alternativo:
-   2b.  O cliente decide mudar a forma do pagamento Após a realização do serviço. 
-   2b1. O cliente  decidindo pagar em dinheiro informa o valor que irá pagar para que seja calculado o troco.
-   2b2. O sistema notifica o cliente de que o pagamento foi selecionado com sucesso. 
-   2b3. O sistema envia o comprovante para o cliente ao final do serviço.
+### Fluxo Alternativo:  
+    2b.  O cliente decide mudar a forma do pagamento Após a realização do serviço. 
+    2b1. O cliente  decidindo pagar em dinheiro informa o valor que irá pagar para que seja calculado o troco.
+    2b2. O sistema notifica o cliente de que o pagamento foi selecionado com sucesso. 
+    2b3. O sistema envia o comprovante para o cliente ao final do serviço.
+
 
 ***
 
