@@ -16,6 +16,6 @@
 * [**Especificação | CSU002**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-CSU002-%7C-Autenticação-do-Usuário)
 * [**Especificação | CSU003**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Solicita%C3%A7%C3%A3o-de-Agendamento)
 * [**Especificação | CSU004**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-CSU004-%7C-Realização-do-Serviço)
-* [**Especificação | CSU005**]
+* [**Especificação | CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU005)
 * [**Especificação | CSU006**]
 * [**Especificação | CSU007**]
