@@ -11,15 +11,15 @@
 
 ### Fluxo Principal:
     1.  O cliente é direcionado à tela de pagamento.
-    3.  A plataforma exibe as opções de pagamento.
-    4.  O cliente seleciona a opção desejada.
-    5.  O cliente tem a opção de escolher usar informações bancárias anteriores ou adicionar novas.
-    6.  O cliente confirma a forma de pagamento desejada.
-    7.  A plataforma confirma as informações.
-    8.  A plataforma efetiva o pagamento.
-    9.  A plataforma arquiva o pagamento.
-    10. A plataforma informa o cliente e o prestador de serviço(Lavanderia) de que o pagamento foi realizado com sucesso.
-    11. A plataforma envia o comprovante ao cliente.
+    2.  A plataforma exibe as opções de pagamento.
+    3.  O cliente seleciona a opção desejada.
+    4.  O cliente tem a opção de escolher usar informações bancárias anteriores ou adicionar novas.
+    5.  O cliente confirma a forma de pagamento desejada.
+    6.  A plataforma confirma as informações.
+    7.  A plataforma efetiva o pagamento.
+    8.  A plataforma arquiva o pagamento.
+    9. A plataforma informa o cliente e o prestador de serviço(Lavanderia) de que o pagamento foi realizado com sucesso.
+    10. A plataforma envia o comprovante ao cliente.
 
 ***
 
