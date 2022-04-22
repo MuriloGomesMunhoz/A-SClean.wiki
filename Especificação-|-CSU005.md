@@ -2,9 +2,9 @@
 |-------------------|:-------------------------------------------------------------------------------------------------------------------:|
 | Atores            |                                          Principal: Cliente                                                         |
 | Sumário           |                                Realiza o pagamento do serviço solicitado.                                           |
-| Pré-Condições     | O cliente necessita selecionar os itens que deseja receber o serviço e realizar o agendamento.                      |
-| Pós-Condições     | A plataforma valida e arquiva os detalhes do agendamento, notifica o cliente e a lavanderia escolhida.              |
-| Ponto de Inclusão |                                              Não há ponto de inclusão.                                              |
+| Pré-Condições     | O cliente deve estar logado no sistema e ter confirmado um agendamento.                                             |
+| Pós-Condições     | A plataforma valida e arquiva os detalhes do pagamento, notifica o cliente e a lavanderia escolhida.                |
+| Ponto de Inclusão |                                        CSU002 - Autentica o Usuário; CSU006 - Gerencia o Pagamento                  |                   
 | Ponto de Extensão |                                              Não há ponto de extensão.                                              |
 
 ***
@@ -17,25 +17,33 @@
     5.  O cliente confirma a forma de pagamento desejada.
     6.  A plataforma confirma as informações.
     7.  A plataforma efetiva o pagamento.
-    8.  A plataforma arquiva o pagamento.
+    8.  A plataforma arquiva o pagamento(histórico).
     9. A plataforma informa o cliente e o prestador de serviço(Lavanderia) de que o pagamento foi realizado com sucesso.
     10. A plataforma envia o comprovante ao cliente.
 
 ***
 
 ### Fluxo Alternativo:  
-    2b.  O cliente decide mudar a forma do pagamento Após a realização do serviço. 
-    2b1. O cliente  decidindo pagar em dinheiro informa o valor que irá pagar para que seja calculado o troco.
-    2b2. O sistema notifica o cliente de que o pagamento foi selecionado com sucesso. 
-    2b3. O sistema envia o comprovante para o cliente ao final do serviço.
+    4.1 - Os dados foram inseridos incorretamente.
+    4.1.2 - A plataforma informa o(s) dado(s) que foram inseridos incorretamente ao cliente.
+    4.1.3 - Retorna ao passo 2 do Fluxo Principal.
+    
+    3.1 - O cliente escolhe realizar o pagamento em dinheiro na entrega do produto.
+    3.1.2 - A plataforma informa ao cliente que o cliente realizar o pagamento no ato da retirada do objeto.
+    3.1.3 - A plataforma notifica a lavanderia de que o pagamento será realizado na retirada do objeto.
+    3.1.4 - Retorna ao passo 8 do Fluxo Principal.
 
 
 ***
 
 ### Fluxo de Exceção:
-    8b.  O sistema nega o pagamento por informações bancárias erradas.
-    8b1. O sistema informa o cliente o motivo do pagamento não ter sido efetivado.
-    8b2. O cliente seleciona novo modo de pagamento.
+    4.1 - O cliente não finaliza o preenchimento das informações requisitadas.
+    4.1.2 - A plataforma informa ao Cliente que os dados não foram completamente preenchidos.
+    4.1.3 - Retorna ao passo 2 do Fluxo Principal.
+    
+    6.1 - A plataforma não consegue validar os dados bancários informados pelo cliente.
+    6.1.2 - A plataforma notifica o cliente da não aprovação do pagamento e o seu motivo.
+    6.1.3 - Retorna ao passo 2 do fluxo principal.
 
 
 
