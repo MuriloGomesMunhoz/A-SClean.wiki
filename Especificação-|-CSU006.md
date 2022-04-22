@@ -1,11 +1,11 @@
-|                   |                                               CSU006 - Gerencia o Pagamento.                                        |
-|-------------------|:-------------------------------------------------------------------------------------------------------------------:|
-| Atores            |                                          Principal: Plataforma(A&SClean)                                            |
-| Sumário           |                                          Gerenciamento de pagamentos.                                               |
-| Pré-Condições     |               O cliente realiza o pagamento e a plataforma valida as informações.                                   |
-| Pós-Condições     |               A plataforma armazena o pagamento e repassa para o prestador de serviço(lavanderia).                  |
-| Ponto de Inclusão |                                              Não há ponto de inclusão.                                              |
-| Ponto de Extensão |                                              Não há ponto de extensão.                                              |
+|                   |                                               CSU006 - Gerencia o Pagamento.                                            |
+|-------------------|:-----------------------------------------------------------------------------------------------------------------------:|
+| Atores            |                                          Principal: Plataforma(A&SClean)                                                |
+| Sumário           |                                          Gerenciamento de pagamento.                                                    |
+| Pré-Condições     |               O cliente realiza o pagamento e a plataforma valida as informações.                                       |
+| Pós-Condições     |A plataforma armazena o pagamento e repassa para o prestador de serviço(lavanderia) após a finalização dos procedimentos.|               
+| Ponto de Inclusão |                                              Não há ponto de inclusão.                                                  |
+| Ponto de Extensão |                                              Não há ponto de extensão.                                                  |
 
 ***
 
@@ -17,8 +17,13 @@
 ***
 
 ### Fluxo Alternativo:
-    3b. A plataforma não efetiva o pagamento devido a dados incorretos ou cartão sem saldo. 
-    4b. A plataforma informa o erro para o cliente e pede para inserir novamente os dados.
+    2.1 - A plataforma não valida as informações inseridas pelo cliente.
+    2.1.2 - A plataforma notifica o cliente de que os dados inseridos não foram validados com sucesso e o motivo.
+    2.1.3 - Retorna ao passo 1 do Fluxo Principal.
+    
+    3.1 - A plataforma não finaliza o processamento do pagamento.
+    3.1.2 -  A plataforma notifica o cliente da não finalização do processamento do pagamento e o motivo.
+    3.1.3 - Retorna ao passo 1 do Fluxo Principal.
 
 ***
 
