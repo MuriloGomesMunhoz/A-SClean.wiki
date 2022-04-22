@@ -1,43 +1,37 @@
-|                   |                                               CSU006 - Gerencia o Pagamento.                                        |
+|                   |                                              CSU007 - Avalia Prestador.                                             |
 |-------------------|:-------------------------------------------------------------------------------------------------------------------:|
 | Atores            |                                          Principal: Cliente                                                         |
 | Sumário           |                                         Realizar a avaliação do serviço prestado.                                   |
-| Pré-Condições     |              O cliente precisa ter um histórico de serviços prestado com avaliações pendentes.                      |
-| Pós-Condições     |               	A plataforma armazena as avaliações dos prestadores de serviços.                                  |
-| Ponto de Inclusão |                                              Não há ponto de inclusão.                                              |
+| Pré-Condições     |              O cliente precisa ter um histórico de serviços contratados e com avaliações pendentes.                 |
+| Pós-Condições     |               	A plataforma armazena as avaliações dos clientes e repassa para os prestadores.                   |                   
+| Ponto de Inclusão |                                              CSU004 - Realiza serviço.                                               |
 | Ponto de Extensão |                                              Não há ponto de extensão.                                              |
 
 ***
 
 ### Fluxo Principal:
-    1. Após um serviço prestado.
-    2. A plataforma exibe a tela para avaliação.
-    3. A plataforma requisita as informações da avaliação.
-    4. O cliente informa a avaliação em estrelas.
-    5. A plataforma armazena as informações da avaliação.
+    1. Cliente retira o produto após a finalização do serviço.
+    2. A plataforma notifica o cliente de que a avaliação do serviço está disponível.
+    3. O cliente opta por deixar uma avaliação ou não.
+    4. A plataforma exibe a página de avaliação ao cliente.
+    5. O cliente informa a qualidade do serviço prestado(através de estrelas).
+    6. A plataforma armazena as informações da avaliação.
+    7. A plataforma repassa a avaliação recebida do cliente para o prestador que foi responsável pelo serviço em questão.
 
 ***
 
 ### Fluxo Alternativo:
-    3b. Cliente pede reembolso.
-    3b1. O cliente avalia negativamente um serviço.
-    3b2. A plataforma exibe as informações do serviço.
-    3b3. O cliente requisita o reembolso do pagamento.
-    3b4. A plataforma valida a solicitação e confirma o reembolso.
-    3b5. O cliente recebe o reembolso.
+    5.1.1 - O cliente opta por avaliar o serviço prestado.
+    5.1.2 - O cliente não preenche a página de avaliação totalmente
+    5.1.3 - O sistema notifica o cliente de que a avaliação não está completa.
+    5.1.4 - Retorna ao passo 4 do fluxo principal.
 
 ***
 
 ### Fluxo de Exceção:
-   2b. Cliente nunca agendou serviços.
-   2b1. Ir para CSU003 - Agendamento.
-
-   3c. Cliente avaliou todos os serviços prestados.
-   3c1. A plataforma não exibe tela de avaliação.
-
-   3b4b. Reembolso não autorizado.
-   3b4b1. A plataforma exibe uma mensagem informando o porque o reembolso não foi autorizado.
-   3b4b2. Retorna ao passo 1 do fluxo alternativo 3b.
+    3.1.1 - O cliente opta por não deixar uma avaliação acerca do serviço prestado.
+    3.1.2 - Retorna à página inicial da plataforma
+    3.1.3 - A plataforma notifica o prestador de que o serviço não foi avaliado.
 
 
 ### Feito por: [Murilo Gomes Munhoz](https://github.com/MuriloGomesMunhoz)
