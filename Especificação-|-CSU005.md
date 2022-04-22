@@ -24,11 +24,11 @@
 ***
 
 ### Fluxo Alternativo:  
-    4.1 - Os dados foram inseridos incorretamente.
+    4.1.1 - Os dados foram inseridos incorretamente.
     4.1.2 - A plataforma informa o(s) dado(s) que foram inseridos incorretamente ao cliente.
     4.1.3 - Retorna ao passo 2 do Fluxo Principal.
     
-    3.1 - O cliente escolhe realizar o pagamento em dinheiro na entrega do produto.
+    3.1.1 - O cliente escolhe realizar o pagamento em dinheiro na entrega do produto.
     3.1.2 - A plataforma informa ao cliente que o cliente realizar o pagamento no ato da retirada do objeto.
     3.1.3 - A plataforma notifica a lavanderia de que o pagamento será realizado na retirada do objeto.
     3.1.4 - Retorna ao passo 8 do Fluxo Principal.
@@ -37,11 +37,11 @@
 ***
 
 ### Fluxo de Exceção:
-    4.1 - O cliente não finaliza o preenchimento das informações requisitadas.
+    4.1.1 - O cliente não finaliza o preenchimento das informações requisitadas.
     4.1.2 - A plataforma informa ao Cliente que os dados não foram completamente preenchidos.
     4.1.3 - Retorna ao passo 2 do Fluxo Principal.
     
-    6.1 - A plataforma não consegue validar os dados bancários informados pelo cliente.
+    6.1.1 - A plataforma não consegue validar os dados bancários informados pelo cliente.
     6.1.2 - A plataforma notifica o cliente da não aprovação do pagamento e o seu motivo.
     6.1.3 - Retorna ao passo 2 do fluxo principal.
 
