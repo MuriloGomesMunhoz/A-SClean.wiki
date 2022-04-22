@@ -17,11 +17,11 @@
 ***
 
 ### Fluxo Alternativo:
-    2.1 - A plataforma não valida as informações inseridas pelo cliente.
+    2.1.1 - A plataforma não valida as informações inseridas pelo cliente.
     2.1.2 - A plataforma notifica o cliente de que os dados inseridos não foram validados com sucesso e o motivo.
     2.1.3 - Retorna ao passo 1 do Fluxo Principal.
     
-    3.1 - A plataforma não finaliza o processamento do pagamento.
+    3.1.1 - A plataforma não finaliza o processamento do pagamento.
     3.1.2 -  A plataforma notifica o cliente da não finalização do processamento do pagamento e o motivo.
     3.1.3 - Retorna ao passo 1 do Fluxo Principal.
 
