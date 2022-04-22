@@ -10,9 +10,14 @@
 ***
 
 ### Fluxo Principal:
-    1. O cliente realiza o pagamento.
-    2. A plataforma recebe os dados do cliente e processa o pagamento
-    3. A plataforma aprova o pagamento, envia o comprovante para o cliente e repassa o valor para o prestador de serviço.
+      1. O cliente informa os dados bancários.
+    2. O sistema valida as informações inseridas
+    3. O sistema notifica o cliente de que as informações foram validadas com sucesso.
+    4. A plataforma processa o pagamento.
+    5. A plataforma notifica o cliente de que o pagamento foi aprovado.
+    6. A plataforma arquiva um comprovante da transação(histórico).
+    7. A plataforma envia o comprovante da transação para o cliente.
+    8. A plataforma aguarda a notificação de finalização do serviço por parte do prestador, para repassar o valor pago pelo cliente para a lavanderia escolhida.
 
 ***
 
