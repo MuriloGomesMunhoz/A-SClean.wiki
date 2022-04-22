@@ -19,3 +19,4 @@
 * 🏷️ [**Especificação | CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU005)
 * 🏷️ [**Especificação | CSU006**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU006)
 * 🏷️ [**Especificação | CSU007**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU007)
+***
