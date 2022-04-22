@@ -1,12 +1,12 @@
 | ![](https://avatars.githubusercontent.com/u/62662399?v=4) | ![](https://avatars.githubusercontent.com/u/69048604?v=4) | ![](https://avatars.githubusercontent.com/u/65295232?v=4) |
 |:----------------------------------------------------:|:----------------------------------------------------:|------------------------------------------------------|
-| Murilo Gomes Munhoz                                  | Joao Pedro Rosa Cezarino                             | Vitor Martins Oliveira                               |
+| [Murilo Gomes Munhoz](https://github.com/MuriloGomesMunhoz)                                 | [João Pedro Rosa Cezarino](https://github.com/akajhon)                             | [Vitor Martins Oliveira](https://github.com/vihmar)                               |
 | R.A:                                                 | R.A: 22.120.021-5                                    | R.A:                                                 |
 
 ***
 
 ## João Pedro Rosa Cezarino
-Estudante de Ciências da Computação no Centro Universitário FEI, engajado em dominar novas tecnologias e sistemas. Interessado em Defesa Cibernética, Cibersegurança, Proteção de dados, Programação e Administracão de infraestruturas e sistemas. Atualmente trabalha na T-Systems do Brasil no cargo de Técnico em Segurança da Informação,  gerenciando de maneira consultiva tecnologias de Cyber Security e apresentando análises de detecção conforme melhores práticas do mercado. Adora sempre se manter atualizado por meio de cursos e formações e se interesso bastante por Segurança da informação.
+Estudante de Ciências da Computação no Centro Universitário FEI, engajado em dominar novas tecnologias e sistemas. Interessado em Defesa Cibernética, Cibersegurança, Proteção de dados, Programação e Administracão de infraestruturas e sistemas. Atualmente trabalha na T-Systems do Brasil no cargo de Técnico em Segurança da Informação,  gerenciando de maneira consultiva tecnologias de Cyber Security e apresentando análises de detecção conforme melhores práticas do mercado. Adora sempre se manter atualizado por meio de cursos e formações e se interessoa bastante por Segurança da informação.
 
 
 ## Murilo Gomes Munhoz
