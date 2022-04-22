@@ -1,10 +1,10 @@
 |                   |                                               CSU004 - Realiza Serviço                                              |
 |-------------------|:-------------------------------------------------------------------------------------------------------------------:|
-| Atores            |                                          Principal: Prestador (Lavanderia)                                          |
+| Atores            |                                          Prestador (Lavanderia)                                          |
 | Sumário           |                                Realiza o processo de lavagem solicitado pelo cliente.                               |
 | Pré-Condições     | O cliente deve ter realizado um agendamento, selecionado os itens que deseja receber o serviço e feito o pagamento. |
 | Pós-Condições     |               A lavanderia deverá terminar o processo de lavagem para entregar os objetos ao cliente.               |
-| Ponto de Inclusão |                                CSU001 - Realiza Cadastro ; CSU007 - Avalia Prestador                                |
+| Ponto de Inclusão |                                Não há ponto de Inclusão.                              |
 | Ponto de Extensão |                                              Não há ponto de extensão.                                              |
 
 ***
@@ -17,7 +17,7 @@
     5. Lavanderia finaliza o serviço.
     6. Sistema notifica cliente da finalização do serviço.
     7. Lavanderia prepara objetos do cliente para entrega.
-    8. Sistema notifica cliente que seu pedido pronto.
+    8. Sistema notifica cliente que seu pedido está pronto.
 
 ***
 
