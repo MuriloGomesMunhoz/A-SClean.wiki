@@ -1,9 +1,9 @@
-|                   |                                               CSU006 - Gerencia o Pagamento.                                            |
+|                   |                                               CSU005 - Gerencia o Pagamento.                                            |
 |-------------------|:-----------------------------------------------------------------------------------------------------------------------:|
-| Atores            |                                          Principal: Plataforma(A&SClean)                                                |
+| Atores            |                                          Sistema(A&SClean)                                                              |
 | Sumário           |                                          Gerenciamento de pagamento.                                                    |
-| Pré-Condições     |               O cliente realiza o pagamento e a plataforma valida as informações.                                       |
-| Pós-Condições     |A plataforma armazena o pagamento e repassa para o prestador de serviço(lavanderia) após a finalização dos procedimentos.|               
+| Pré-Condições     |               O cliente realiza o pagamento e o sistema valida as informações.                                          |
+| Pós-Condições     |O sistema armazena o pagamento e repassa para o prestador de serviço(lavanderia) após a finalização dos procedimentos.   |               
 | Ponto de Inclusão |                                              Não há ponto de inclusão.                                                  |
 | Ponto de Extensão |                                              Não há ponto de extensão.                                                  |
 
