@@ -1,4 +1,4 @@
-|                   |                                               CSU005 - Realiza Pagamento                                            |
+|                   |                                               CSU004 - Realiza Pagamento                                            |
 |-------------------|:-------------------------------------------------------------------------------------------------------------------:|
 | Atores            |                                          Principal: Cliente                                                         |
 | Sumário           |                                Realiza o pagamento do serviço solicitado.                                           |
