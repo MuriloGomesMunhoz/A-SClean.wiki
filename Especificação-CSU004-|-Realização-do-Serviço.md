@@ -13,9 +13,9 @@
     1. Lavanderia recebe os itens.
     2. Lavanderia verifica na plataforma se os itens estão de acordo com os solicitados.
     3. Lavanderia confirma que iniciará o serviço.
-    4. Plataforma notifica cliente do inicio do serviço.
+    4. Sistema notifica cliente do inicio do serviço.
     5. Lavanderia finaliza o serviço.
-    6. Plataforma notifica cliente da finalização do serviço.
+    6. Sistema notifica cliente da finalização do serviço.
     7. Lavanderia prepara objetos do cliente para entrega.
     8. Plataforma notifica cliente que seu pedido está pronto.
 
