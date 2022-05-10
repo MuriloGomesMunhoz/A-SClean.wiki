@@ -4,14 +4,14 @@
 
 ### Atores do sistema:
 	1. Cliente: Usuários finais que usarão o sistema para agendamento de serviços de lavagem.
-	2. Prestador: Usuários intermediários que farão uso da plataforma para disponibilizar seus serviços de mão de obra.
-	3. A&SClean: Plataforma que irá gerenciar o pagamento, a logística e o agendamento dos serviços prestados da lavanderia.
+	2. Prestador: Usuários intermediários que farão uso do sistema para disponibilizar seus serviços de mão de obra.
+	3. A&SClean: Sistema que irá gerenciar o pagamento, a logística e o agendamento dos serviços prestados da lavanderia.
  
 ***
 
 ### Casos de uso:
-	1. CSU001 - Realiza cadastro: Funcionalidade em que o cliente e a lavanderia irão solicitar a adesão à plataforma.
-	2. CSU002 - Autentica o Usuário: Funcionalidade que terá a função de autenticar o usuário à plataforma utilizando as credencias previamente cadastradas.
+	1. CSU001 - Realiza cadastro: Funcionalidade em que o cliente e a lavanderia irão solicitar a adesão ao sistema.
+	2. CSU002 - Autentica o Usuário: Funcionalidade que terá a função de autenticar o usuário ao sistema utilizando as credencias previamente cadastradas.
     4. CSU003 - Solicita Agendamento: Funcionalidade em que o cliente irá agendar o serviço desejado de acordo com as datas disponíveis informadas pela lavanderia escolhida.
 	3. CSU004 - Realiza Serviço: Funcionalidade em que a lavanderia executará o serviço escolhido pelo cliente.
 	4. CSU005 - Realiza Pagamento: Funcionalidade na qual o cliente irá fazer o pagamento do serviço escolhido.
