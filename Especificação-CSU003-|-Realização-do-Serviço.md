@@ -1,4 +1,4 @@
-|                   |                                               CSU004 - Realiza Serviço                                              |
+|                   |                                               CSU003 - Realiza Serviço                                              |
 |-------------------|:-------------------------------------------------------------------------------------------------------------------:|
 | Atores            |                                          Prestador (Lavanderia)                                          |
 | Sumário           |                                Realiza o processo de lavagem solicitado pelo cliente.                               |
