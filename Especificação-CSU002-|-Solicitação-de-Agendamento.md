@@ -1,18 +1,18 @@
 ***
 
-|                   |                                                CSU003 - Solicita Agendamento                                                |
+|                   |                                                CSU002 - Solicita Agendamento                                                |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Cliente                                                                                        |
 | Sumário           | Realiza a solicitação de agendamento de um novo serviço.                                                                                   |
-| Pré-Condições     | A plataforma exibe a página inicial contendo os objetos que podem ser escolhidos pelo usuário, as lavanderias próximas e os respectivos horários disponíveis. O Cliente já deve estar logado na plataforma para desencadear esta situação.       |
+| Pré-Condições     | O sistema exibe a página inicial contendo os objetos que podem ser escolhidos pelo usuário, as lavanderias próximas e os respectivos horários disponíveis. O Cliente já deve estar logado no sistema para desencadear esta situação.       |
 | Pós-Condições     | O sistema armazena os detalhes do agendamento, notifica o cliente e o lavanderia escolhida. |
-| Ponto de Inclusão | CSU001 - Realiza Cadastro; CSU002 - Autentica o Usuário                                                        |
+| Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                        |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                                                |
 
 ***
 
 ### Fluxo Principal:
-    1. O cliente realiza o login na plataforma com sucesso.
+    1. O cliente realiza o login no sistema com sucesso.
     2. O sistema exibe a página Inicial contendo os objetos que podem ser escolhidos para a lavagem.
     3. O cliente escolhe o objeto que deseja lavar.
     4. O sistema apresenta as lavanderia mais próximas ao cliente em que o serviço pode ser executado.
