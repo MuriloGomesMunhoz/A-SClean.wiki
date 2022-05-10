@@ -2,21 +2,21 @@
 |                   |                                                CSU001 - Realiza Cadastro                                                |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Cliente/ Prestador de Serviço                                                                                           |
-| Sumário           | Realizar o cadastro na plataforma A                                                                                     |
-| Pré-Condições     | A plataforma exibe a página de cadastro requisitando os dados pessoais através das caixas de entrada de texto.          |
-| Pós-Condições     | O sistema deve armazenar as informações pessoais dos usuários e autenticar o usuário na plataforma, liberando o acesso. |
-| Ponto de Inclusão | CSU004 - Realiza Serviço                                                           |
+| Sumário           | Realizar o cadastro no Sistema                                                                                     |
+| Pré-Condições     | O sistema exibe a página de cadastro requisitando os dados pessoais através das caixas de entrada de texto.          |
+| Pós-Condições     | O sistema deve armazenar as informações pessoais dos usuários e autenticar o usuário, liberando o acesso. |
+| Ponto de Inclusão | Não há                                                            |
 | Ponto de Extensão | Não há                                                                                                                  |
 
 ***
 
 ### Fluxo Principal:
-    1. O cliente acessa a plataforma.
+    1. O cliente acessa o sistema.
     2. O sistema exibe a página de cadastro.
     3. O cliente preenche as caixas de entrada com as informações requisitadas.
     4. O sistema realiza a validação dos dados.
     5. O sistema armazena os dados recebidos do cliente.
-    6. O cliente tem o acesso à plataforma liberado.
+    6. O cliente tem o acesso ao sistema liberado.
 
 ***
 
