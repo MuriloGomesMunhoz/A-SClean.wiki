@@ -17,7 +17,7 @@
     5. Lavanderia finaliza o serviço.
     6. Sistema notifica cliente da finalização do serviço.
     7. Lavanderia prepara objetos do cliente para entrega.
-    8. Plataforma notifica cliente que seu pedido está pronto.
+    8. Sistema notifica cliente que seu pedido está pronto.
 
 ***
 
