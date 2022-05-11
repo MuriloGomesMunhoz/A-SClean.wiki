@@ -4,8 +4,8 @@
 | Sumário           |                                Realiza o processo de lavagem solicitado pelo cliente.                               |
 | Pré-Condições     | O cliente deve ter realizado um agendamento, selecionado os itens que deseja receber o serviço e feito o pagamento. |
 | Pós-Condições     |               A lavanderia deverá terminar o processo de lavagem para entregar os objetos ao cliente.               |
-| Ponto de Inclusão |                                Não há ponto de Inclusão.                              |
-| Ponto de Extensão |                                              Não há ponto de extensão.                                              |
+| Ponto de Inclusão |                                Não há nenhum Ponto de Inclusão.                              |
+| Ponto de Extensão |                                              Não há nenhum Ponto de extensão.                                              |
 
 ***
 
