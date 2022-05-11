@@ -13,7 +13,7 @@
 * 📝 [**Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Casos-de-Uso)
 ***
 * 🏷️ [**Especificação | CSU001**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Cadastro-na-Plataforma)
-* 🏷️ [**Especificação | CSU002**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Solicita%C3%A7%C3%A3o-de-Agendamento)
+* 🏷️ [**Especificação | CSU002**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Solicita%C3%A7%C3%A3o-de-Agendamento)
 * 🏷️ [**Especificação | CSU003**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-CSU003-%7C-Realização-do-Serviço)
 * 🏷️ [**Especificação | CSU004**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU005)
 * 🏷️ [**Especificação | CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU006)
