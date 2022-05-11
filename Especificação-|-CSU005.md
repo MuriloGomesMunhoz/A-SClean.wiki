@@ -10,7 +10,7 @@
 ***
 
 ### Fluxo Principal:
-      1. O cliente informa os dados bancários.
+    1. O cliente informa os dados bancários.
     2. O sistema valida as informações inseridas
     3. O sistema notifica o cliente de que as informações foram validadas com sucesso.
     4. A plataforma processa o pagamento.
@@ -27,7 +27,7 @@
     2.1.3 - Retorna ao passo 1 do Fluxo Principal.
     
     3.1.1 - A plataforma não finaliza o processamento do pagamento.
-    3.1.2 -  A plataforma notifica o cliente da não finalização do processamento do pagamento e o motivo.
+    3.1.2 - A plataforma notifica o cliente da não finalização do processamento do pagamento e o motivo.
     3.1.3 - Retorna ao passo 1 do Fluxo Principal.
 
 ***
