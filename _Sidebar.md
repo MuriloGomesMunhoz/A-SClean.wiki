@@ -21,3 +21,4 @@
 ***
 * 👨🏻‍💼 [**Diagrama de Domínio / Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Dom%C3%ADnio)
 ***
+* 👤 [**Sequência dos Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso)
