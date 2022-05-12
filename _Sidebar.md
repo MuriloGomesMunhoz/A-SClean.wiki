@@ -19,6 +19,6 @@
 * 🏷️ [**Especificação | CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU005)
 * 🏷️ [**Especificação | CSU006**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU006)
 ***
-* 👨🏻‍💼 [**Diagrama de Domínio / Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Dom%C3%ADnio)
+* 👨🏻‍💼 [**Diagrama de Domínio / Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Dom%C3%ADnio--&-Dicion%C3%A1rio-de-Dados)
 ***
 * 👤 [**Sequência dos Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso)
