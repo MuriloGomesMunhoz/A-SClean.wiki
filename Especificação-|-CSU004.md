@@ -16,7 +16,7 @@
     4.  O cliente tem a opção de escolher usar informações bancárias anteriores ou adicionar novas.
     5.  O cliente confirma a forma de pagamento desejada.
     6.  O sistema confirma as informações.
-    7.  O sistema efetiva o pagamento.
+    7.  O sistema registra o pagamento.
     8.  O sistema arquiva o pagamento(histórico).
     9. O sistema informa o cliente e o prestador de serviço(Lavanderia) de que o pagamento foi realizado com sucesso.
     10. O sistema envia o comprovante ao cliente.
