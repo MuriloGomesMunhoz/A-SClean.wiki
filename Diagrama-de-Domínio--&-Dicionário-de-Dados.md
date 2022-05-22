@@ -1,4 +1,4 @@
-![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/image/Diagrama_Dominio.png)
+![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/image/Diagrama_de_%20Domínio.png)
 
 ***
 
