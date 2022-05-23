@@ -27,3 +27,5 @@
 * 👤 [**Sequência CSU004**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-004-%7C-Realiza-Pagamento)
 * 👤 [**Sequência CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-005-%7C-Gerencia-o-Pagamento)
 * 👤 [**Sequência CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-006-%7C-Cadastro-na-Plataforma)
+
+***
