@@ -21,4 +21,9 @@
 ***
 * 👨🏻‍💼 [**Diagrama de Domínio / Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Dom%C3%ADnio--&-Dicion%C3%A1rio-de-Dados)
 ***
-* 👤 [**Sequência dos Casos de Uso**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso)
+* 👤 [**Sequência CSU001**]()
+* 👤 [**Sequência CSU002**]()
+* 👤 [**Sequência CSU003**]()
+* 👤 [**Sequência CSU004**]()
+* 👤 [**Sequência CSU005**]()
+* 👤 [**Sequência CSU005**]()
