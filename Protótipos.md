@@ -18,7 +18,7 @@ Tela para cadastro de Lavanderias
 ## Solicitação de Agendamento
 Tela para solicitação de novos agendamentos
 
-![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/96fec0ac259c3109fa801086592f080482afe7ca/image/prototypes_joao/Agendamento_01.png)![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/96fec0ac259c3109fa801086592f080482afe7ca/image/prototypes_joao/Agendamento_02.png)
+![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/96fec0ac259c3109fa801086592f080482afe7ca/image/prototypes_joao/Agendamento_01.png)![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/image/prototypes_vitor/Pagamento2.png)
 
 ## Modificação de agendamentos
 Tela para modificação de agendamento
