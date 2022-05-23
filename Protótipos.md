@@ -45,3 +45,8 @@ Tela para outras funcionalidades
 
 ![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/c9e977e2ebe68b282d4afcea3f70f1c000882263/image/prototypes_vitor/ETC.png)
 
+## Notificações
+Pop-ups de notificação ao Cliente
+
+![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/c9e977e2ebe68b282d4afcea3f70f1c000882263/image/prototypes_vitor/Notificações.png)
+
