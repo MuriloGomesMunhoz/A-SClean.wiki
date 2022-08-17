@@ -17,7 +17,7 @@
 * 🏷️ [**Especificação | CSU003**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-CSU003-%7C-Realização-do-Serviço)
 * 🏷️ [**Especificação | CSU004**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-CSU004-%7C-Realiza-Pagamento)
 * 🏷️ [**Especificação | CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especifica%C3%A7%C3%A3o-CSU005-%7C-Gerencia-o-Pagamento)
-* 🏷️ [**Especificação | CSU006**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-%7C-CSU006)
+* 🏷️ [**Especificação | CSU006**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Avalia-Prestador)
 ***
 * 👨🏻‍💼 [**Diagrama de Domínio / Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Dom%C3%ADnio--&-Dicion%C3%A1rio-de-Dados)
 ***
