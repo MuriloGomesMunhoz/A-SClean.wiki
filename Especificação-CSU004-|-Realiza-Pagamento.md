@@ -1,6 +1,6 @@
 |                   |                                               CSU004 - Realiza Pagamento                                            |
 |-------------------|:-------------------------------------------------------------------------------------------------------------------:|
-| Atores            |                                          Principal: Cliente                                                         |
+| Atores            |                                          Cliente                                                         |
 | Sumário           |                                Realiza o pagamento do serviço solicitado.                                           |
 | Pré-Condições     | O cliente deve estar logado no sistema e ter confirmado um agendamento.                                             |
 | Pós-Condições     | O sistema valida e arquiva os detalhes do pagamento, notifica o cliente e a lavanderia escolhida.                |
@@ -29,9 +29,8 @@
     4.1.3 - Retorna ao passo 2 do Fluxo Principal.
     
     3.1.1 - O cliente escolhe realizar o pagamento em dinheiro na entrega do produto.
-    3.1.2 - O sistema informa ao cliente que o cliente realizar o pagamento no ato da retirada do objeto.
-    3.1.3 - O sistema notifica a lavanderia de que o pagamento será realizado na retirada do objeto.
-    3.1.4 - Retorna ao passo 8 do Fluxo Principal.
+    3.1.2 - O sistema notifica a lavanderia de que o pagamento será realizado na retirada do objeto.
+    3.1.3 - Retorna ao passo 8 do Fluxo Principal.
 
 
 ***
