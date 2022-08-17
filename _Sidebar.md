@@ -25,7 +25,7 @@
 * 👤 [**Sequência CSU002**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-002-%7C-Solicita%C3%A7%C3%A3o-de-Agendamento)
 * 👤 [**Sequência CSU003**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-003-%7C-Realiza%C3%A7%C3%A3o-do-Servi%C3%A7o)
 * 👤 [**Sequência CSU004**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-004-%7C-Realiza-Pagamento)
-* 👤 [**Sequência CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-CSU005-%7C-Gerencia-o-Pagamento)
+* 👤 [**Sequência CSU005**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-005-%7C-Gerencia-o-Pagamento)
 * 👤 [**Sequência CSU006**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Especificação-CSU006-%7C-Avalia-Prestador)
 
 ***
