@@ -1,1 +1,1 @@
-teste
+![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/image/class_diagram.png)
