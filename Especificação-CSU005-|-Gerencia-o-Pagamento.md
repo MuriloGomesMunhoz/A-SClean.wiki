@@ -11,7 +11,7 @@
 
 ### Fluxo Principal:
     1. A A&SClean notifica o cliente de que as informações foram validadas com sucesso.
-    2. A A&SClean processa o pagamento.
+    2. O Banco processa o pagamento.
     3. A A&SClean notifica o cliente de que o pagamento foi aprovado.
     4. A A&SClean arquiva um comprovante da transação(histórico).
     5. A A&SClean envia o comprovante da transação para o cliente.
