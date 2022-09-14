@@ -35,6 +35,3 @@
 ### Fluxo de Exceção:
     Não há fluxo de exceção.
 
-
-
-### Feito por: [Murilo Gomes Munhoz](https://github.com/MuriloGomesMunhoz)
