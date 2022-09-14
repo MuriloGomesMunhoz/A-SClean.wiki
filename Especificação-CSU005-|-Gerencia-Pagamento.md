@@ -1,4 +1,4 @@
-|                   |                                               CSU005 - Gerencia o Pagamento.                                            |
+|                   |                                               CSU005 - Gerencia Pagamento                                            |
 |-------------------|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            |                                          Banco                                                            |
 | Sumário           |                                          Gerenciamento de pagamento.                                                    |
