@@ -10,14 +10,12 @@
 ***
 
 ### Fluxo Principal:
-    1. O cliente informa os dados bancários.
-    2. A A&SClean valida as informações inseridas
-    3. A A&SClean notifica o cliente de que as informações foram validadas com sucesso.
-    4. A A&SClean processa o pagamento.
-    5. A A&SClean notifica o cliente de que o pagamento foi aprovado.
-    6. A A&SClean arquiva um comprovante da transação(histórico).
-    7. A A&SClean envia o comprovante da transação para o cliente.
-    8. A A&SClean aguarda a notificação de finalização do serviço por parte do prestador, para repassar o valor pago pelo cliente para a lavanderia escolhida.
+    1. A A&SClean notifica o cliente de que as informações foram validadas com sucesso.
+    2. A A&SClean processa o pagamento.
+    3. A A&SClean notifica o cliente de que o pagamento foi aprovado.
+    4. A A&SClean arquiva um comprovante da transação(histórico).
+    5. A A&SClean envia o comprovante da transação para o cliente.
+    6. A A&SClean aguarda a notificação de finalização do serviço por parte do prestador, para repassar o valor pago pelo cliente para a lavanderia escolhida.
 
 ***
 
