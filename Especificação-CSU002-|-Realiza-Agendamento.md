@@ -1,6 +1,6 @@
 ***
 
-|                   |                                                CSU002 - Solicita Agendamento                                                |
+|                   |                                                CSU002 - Realiza Agendamento                                                |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Cliente                                                                                        |
 | Sumário           | Realiza a solicitação de agendamento de um novo serviço.                                                                                   |
