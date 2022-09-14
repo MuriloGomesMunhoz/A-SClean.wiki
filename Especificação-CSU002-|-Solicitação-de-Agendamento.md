@@ -13,25 +13,25 @@
 
 ### Fluxo Principal:
     1. O cliente realiza o login no sistema com sucesso.
-    2. O sistema exibe a página Inicial contendo os objetos que podem ser escolhidos para a lavagem.
+    2. A A&SClean exibe a página Inicial contendo os objetos que podem ser escolhidos para a lavagem.
     3. O cliente escolhe o objeto que deseja lavar.
-    4. O sistema apresenta as lavanderia mais próximas ao cliente em que o serviço pode ser executado.
+    4. A A&SClean apresenta as lavanderia mais próximas ao cliente em que o serviço pode ser executado.
     5. O cliente seleciona a lavanderia desejada.
-    6. O sistema exibe os horários e datas disponíveis para execução do serviço na lavanderia escolhida.
+    6. A A&SClean exibe os horários e datas disponíveis para execução do serviço na lavanderia escolhida.
     7. O cliente seleciona a data e o horário desejado.
-    8. O sistema armazena os dados do agendamento realizado
+    8. A A&SClean armazena os dados do agendamento realizado
     9. O cliente confirma os dados do agendamento.
-    10. O sistema notifica a lavanderia escolhida e o cliente.
+    10. A A&SClean notifica a lavanderia escolhida e o cliente.
 
 
 ***
 
 ### Fluxo Alternativo:
-    4.1 - O sistema informa que não existem lavanderias disponíveis na região do cliente
+    4.1 - A A&SClean informa que não existem lavanderias disponíveis na região do cliente
     4.1.2 - Retorna ao passo 2 do Fluxo Principal.
 
     7.1 - O cliente escolhe uma data não disponível na lavanderia desejada.
-    7.1.2 - O sistema alerta que o serviço desejado não está disponível no horário escolhido na lavanderia requisitada.
+    7.1.2 - A A&SClean alerta que o serviço desejado não está disponível no horário escolhido na lavanderia requisitada.
     7.1.3 - Retorna ao passo 5 do Fluxo Principal.
 
 ***
