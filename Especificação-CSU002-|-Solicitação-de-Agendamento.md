@@ -4,8 +4,8 @@
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Cliente                                                                                        |
 | Sumário           | Realiza a solicitação de agendamento de um novo serviço.                                                                                   |
-| Pré-Condições     | O sistema exibe a página inicial contendo os objetos que podem ser escolhidos pelo usuário, as lavanderias próximas e os respectivos horários disponíveis. O Cliente já deve estar logado no sistema para desencadear esta situação.       |
-| Pós-Condições     | O sistema armazena os detalhes do agendamento, notifica o cliente e o lavanderia escolhida. |
+| Pré-Condições     | A A&SClean exibe a página inicial contendo os objetos que podem ser escolhidos pelo usuário, as lavanderias próximas e os respectivos horários disponíveis. O Cliente já deve estar logado no sistema para desencadear esta situação.       |
+| Pós-Condições     | A A&SClean armazena os detalhes do agendamento, notifica o cliente e o lavanderia escolhida. |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                        |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                                                |
 
