@@ -3,7 +3,7 @@
 | Atores            |                                          Cliente                                                         |
 | Sumário           |                                Realiza o pagamento do serviço solicitado.                                           |
 | Pré-Condições     | O cliente deve estar logado no sistema e ter confirmado um agendamento.                                             |
-| Pós-Condições     | O sistema valida e arquiva os detalhes do pagamento, notifica o cliente e a lavanderia escolhida.                |
+| Pós-Condições     | A A&SClean valida e arquiva os detalhes do pagamento, notifica o cliente e a lavanderia escolhida.                |
 | Ponto de Inclusão |                                        Não há nenhum ponto de extensão                 |                   
 | Ponto de Extensão |                                              Não há nenhum ponto de extensão.                                              |
 
