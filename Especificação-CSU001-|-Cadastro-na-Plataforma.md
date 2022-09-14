@@ -3,8 +3,8 @@
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Cliente/ Prestador de Serviço                                                                                           |
 | Sumário           | Realizar o cadastro no Sistema                                                                                     |
-| Pré-Condições     | O sistema exibe a página de cadastro requisitando os dados pessoais através das caixas de entrada de texto.          |
-| Pós-Condições     | O sistema deve armazenar as informações pessoais dos usuários e autenticar o usuário, liberando o acesso. |
+| Pré-Condições     | A A&SClean exibe a página de cadastro requisitando os dados pessoais através das caixas de entrada de texto.          |
+| Pós-Condições     | A A&SClean deve armazenar as informações pessoais dos usuários e autenticar o usuário, liberando o acesso. |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                            |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                                                 |
 
