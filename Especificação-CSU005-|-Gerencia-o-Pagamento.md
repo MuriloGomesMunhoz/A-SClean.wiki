@@ -1,6 +1,6 @@
 |                   |                                               CSU005 - Gerencia o Pagamento.                                            |
 |-------------------|:-----------------------------------------------------------------------------------------------------------------------:|
-| Atores            |                                          A&SClean                                                             |
+| Atores            |                                          Banco                                                            |
 | Sumário           |                                          Gerenciamento de pagamento.                                                    |
 | Pré-Condições     |               O cliente realiza o pagamento e o sistema valida as informações.                                          |
 | Pós-Condições     |A A&SClean armazena o pagamento e repassa para o prestador de serviço(lavanderia) após a finalização dos procedimentos.   |               
