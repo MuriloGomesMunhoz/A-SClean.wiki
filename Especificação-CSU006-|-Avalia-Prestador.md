@@ -28,6 +28,3 @@
     3.1 - O cliente não preenche a página de avaliação totalmente
     3.1.1 - A A&S Clean registra a avaliação como pendente.
     3.1.2 - Ao realizar uma nova solicitação de serviço o cliente é obrigado a retornar ao passo 3 do Fluxo Principal.
-
-
-### Feito por: [Murilo Gomes Munhoz](https://github.com/MuriloGomesMunhoz)
