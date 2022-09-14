@@ -1,10 +1,10 @@
-|                   |                                              CSU006 - Avalia Prestador.                                             |
+|                   |                                              CSU006 - Avalia Prestador                                             |
 |-------------------|:-------------------------------------------------------------------------------------------------------------------:|
 | Atores            |                                         Cliente                                                                     |
 | Sumário           |                                         Realizar a avaliação do serviço prestado.                                   |
 | Pré-Condições     |              O cliente deverá ter uma avaliação pendente de um serviço realizado.                 |
 | Pós-Condições     |               	A A&S Clean armazena as avaliações dos clientes e repassa para os prestadores.                   |                   
-| Ponto de Inclusão |                                              CSU004 - Realiza serviço.                                               |
+| Ponto de Inclusão |                                              Não há ponto de inclusão.                                               |
 | Ponto de Extensão |                                              Não há ponto de extensão.                                              |
 
 ***
