@@ -1,5 +1,5 @@
 ## Diagrama de Casos de uso:
-![casoUso](https://github.com/MuriloGomesMunhoz/A-SClean/tree/main/resources/casoUso.PNG)
+![casoUso](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/resources/casoUso.png)
 
 ## Grupo: 
 ### [João Pedro Rosa Cezarino - 22.120.021-5](https://github.com/akajhon)
