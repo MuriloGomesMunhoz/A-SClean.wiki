@@ -43,7 +43,3 @@
     6.1.1 - A A&SClean não consegue validar os dados bancários informados pelo cliente.
     6.1.2 - A A&SClean notifica o cliente da não aprovação do pagamento e o seu motivo.
     6.1.3 - Retorna ao passo 2 do fluxo principal.
-
-
-
-### Feito por: [Vítor Martins Oliveira](https://github.com/vihmar)
