@@ -39,5 +39,3 @@
 ### Fluxo de Exceção:
     9.1 - O cliente não confirma o agendamento por completo.
     9.1.2 - Retorna ao passo 2 do Fluxo Principal.
-
-### Feito por: [João Pedro Rosa Cezarino](https://github.com/akajhon)
