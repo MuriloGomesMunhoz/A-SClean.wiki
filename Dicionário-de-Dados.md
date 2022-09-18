@@ -5,7 +5,7 @@
 ### Atores do sistema:
 	1. Cliente: Usuários finais que usarão o sistema para agendamento de serviços de lavagem.
 	2. Prestador: Usuários intermediários que farão uso do sistema para disponibilizar seus serviços de mão de obra.
-	3. A&SClean: Sistema que irá gerenciar o pagamento, a logística e o agendamento dos serviços prestados da lavanderia.
+	3. Banco: Sistema que irá gerenciar o pagamento.
  
 ***
 
