@@ -22,6 +22,7 @@
 * 👨🏻‍💼 [**Diagrama de Domínio / Dicionário de Dados**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Dom%C3%ADnio--&-Dicion%C3%A1rio-de-Dados)
 * 🗒 [**Diagrama de Classes**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Classes)
 ***
+👨🏻‍🏫 **Destro** 👨🏻‍🏫
 * 👤 [**Sequência CSU001**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Cadastro-na-Plataforma)
 * 👤 [**Sequência CSU002**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-002-%7C-Solicita%C3%A7%C3%A3o-de-Agendamento)
 * 👤 [**Sequência CSU003**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-003-%7C-Realiza%C3%A7%C3%A3o-do-Servi%C3%A7o)
