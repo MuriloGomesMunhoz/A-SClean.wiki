@@ -32,6 +32,3 @@
     3.1.2 - A A&SClean informa ao Cliente que os dados não foram completamente preenchidos.
     3.1.3 - Retorna ao passo 2 do Fluxo Principal.
 
-
-### _Feito por: [João Pedro Rosa Cezarino](https://github.com/akajhon)_
-
