@@ -31,7 +31,3 @@
     2.1.1 - A A&SClean notifica o cliente do erro.
     2.1.2 - Cliente recebe o reembolso com uma leve taxa de multa.
     2.1.3 - Pula para o passo 6 do Fluxo Principal.
-
-
-
-### Feito por: [Vítor Martins Oliveira](https://github.com/vihmar)
