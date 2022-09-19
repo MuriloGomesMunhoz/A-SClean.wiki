@@ -1,1 +1,1 @@
-![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/image/class_diagram.png)
+![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/resources/class_diagrams.png)
