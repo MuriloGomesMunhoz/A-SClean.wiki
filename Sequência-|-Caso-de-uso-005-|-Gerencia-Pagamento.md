@@ -1,1 +1,1 @@
-![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/image/Diagrama%20de%20Sequência/Gerencia%20Pagamento.png)
+![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/resources/sequence_gerencia_pagamento.png
