@@ -31,3 +31,12 @@
 * 👤 [**Sequência CSU006**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-006-%7C-Avalia-Prestador)
 
 ***
+
+* 👨🏻‍🏫 [**Estado - Lavanderia**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
+* 👨🏻‍🏫 [**Estado - Cliente**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
+* 👨🏻‍🏫 [**Estado - Endereço**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
+* 👨🏻‍🏫 [**Estado - Lavagem**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
+* 👨🏻‍🏫 [**Estado - Pagamento**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
+* 👨🏻‍🏫 [**Estado - Usuário**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
+
+***
