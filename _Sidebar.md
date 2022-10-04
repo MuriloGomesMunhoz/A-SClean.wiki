@@ -35,7 +35,7 @@
 * 👨🏻‍🏫 [**Estado - Lavanderia**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
 * 👨🏻‍🏫 [**Estado - Cliente**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-estados-%7C-classe-Cliente)
 * 👨🏻‍🏫 [**Estado - Endereço**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-estados-%7C-classe-Endereco)
-* 👨🏻‍🏫 [**Estado - Lavagem**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
+* 👨🏻‍🏫 [**Estado - Lavagem**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-estados-%7C-classe-Lavagem)
 * 👨🏻‍🏫 [**Estado - Pagamento**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
 * 👨🏻‍🏫 [**Estado - Usuário**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Sequ%C3%AAncia-%7C-Caso-de-uso-001-%7C-Realiza-Cadastro)
 
