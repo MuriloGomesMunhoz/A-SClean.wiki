@@ -1,0 +1,1 @@
+![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/image/diagramaEstados/diagrama_estados_cliente.png)
