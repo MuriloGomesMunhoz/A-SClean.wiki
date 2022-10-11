@@ -47,7 +47,7 @@
 
 ***
 
-* 🔗[**Componentes**]()
+* 🔗[**Componentes**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Componentes)
 
 ***
 
