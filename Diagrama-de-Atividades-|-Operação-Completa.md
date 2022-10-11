@@ -1,0 +1,1 @@
+![](https://github.com/MuriloGomesMunhoz/A-SClean/blob/main/image/Diagrama%20de%20atividades/Diagrama%20de%20atividades-Opera%C3%A7%C3%A3o%20completa.png)
