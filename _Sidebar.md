@@ -43,4 +43,4 @@
 
 * 👩🏻‍💻 [**Atividade - Operação Completa**]()
 * 👩🏻‍💻 [**Atividade - Pagamento**]()
-* 👩🏻‍💻 [**Atividade - Livre**]()
+* 👩🏻‍💻 [**Atividade - Livre**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Atividades-%7C-Livre)
