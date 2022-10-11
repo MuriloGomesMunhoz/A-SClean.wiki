@@ -40,3 +40,7 @@
 * 👨🏻‍🏫 [**Estado - Usuário**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-estados-%7C-classe-Usuario)
 
 ***
+
+* 👩🏻‍💻 [**Atividade - Operação Completa**]()
+* 👩🏻‍💻 [**Atividade - Pagamento**]()
+* 👩🏻‍💻 [**Atividade - Livre**]()
