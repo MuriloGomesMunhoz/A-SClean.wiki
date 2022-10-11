@@ -58,7 +58,7 @@
 
 * 👩🏻‍💻 [**Atividade - Operação Completa**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Atividades-%7C-Opera%C3%A7%C3%A3o-Completa)
 * 👩🏻‍💻 [**Atividade - Pagamento**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Atividades-%7C-Pagamento)
-* 👩🏻‍💻 [**Atividade - Livre**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Atividades-%7C-Livre)
+* 👩🏻‍💻 [**Atividade - Cadastro**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Diagrama-de-Atividades-%7C-Cadastro)
 
 ***
 
